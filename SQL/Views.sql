@@ -1,4 +1,3 @@
-
 --A View is a saved SQL query that behaves like a virtual table. It simplifies complex queries and is useful for reporting---
 --VIEW FOR MOVIE DETAILS--
 CREATE VIEW vw_MovieDetails AS
