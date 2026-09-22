@@ -1,4 +1,4 @@
-# Data-Analyst-beginner-projects
+# MovieAppDatabase
 ## Overview
 MovieAppDB is a Microsoft SQL Server database project developed to demonstrate relational database design and SQL querying skills. The database stores information about movies, genres, actors, and movie ratings, allowing users to perform data analysis using SQL queries and views.
 
